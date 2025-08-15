@@ -1,0 +1,260 @@
+<html>
+
+<head>
+    <title>My Restaurant Website</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            background-color: #f9f9f9;
+        }
+
+        nav {
+            background-color: #333;
+            color: white;
+            padding: 10px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav .logo {
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav ul li a:hover {
+            text-decoration: underline;
+        }
+
+        .banner {
+            background-image: url("restaurant-decor-ideas.jpeg");
+            height: 400px;
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: rgb(255, 255, 255);
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+        }
+
+        .banner h1 {
+            font-size: 48px;
+            background-color: rgba(0, 0, 0, 0.4);
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        .content {
+            padding: 20px;
+            text-align: center;
+        }
+
+        .specialties {
+            background-color: #fff;
+            padding: 50px 0;
+        }
+
+        .specialties h2 {
+            font-size: 36px;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .specialties .items {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .specialty-item {
+            background-color: #f1f1f1;
+            padding: 20px;
+            width: 250px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .specialty-item img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .specialty-item h3 {
+            margin: 15px 0 10px;
+        }
+
+        .portfolio {
+            padding: 50px 0;
+            background-color: #fafafa;
+            text-align: center;
+        }
+
+        .portfolio h2 {
+            font-size: 36px;
+            margin-bottom: 20px;
+        }
+
+        .portfolio .gallery {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .gallery-item {
+            width: 300px;
+            overflow: hidden;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            transition: transform .3s;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+
+        .gallery-item p {
+            padding: 10px;
+            font-weight: bold;
+            background-color: #fff;
+        }
+
+        .social-media {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 50px 20px;
+    }
+    
+    .social-media h2 {
+    font-size: 36px;
+    margin-bottom: 10px;
+    }
+
+.social-media p {
+    margin-bottom: 20px;
+    font-size: 16px;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.social-icons a img {
+    width: 50px;
+    height: 50px;
+    filter: invert(100%);
+    transition: transform .3s;
+}
+
+.social-icons a img:hover {
+    transform: scale(1.2);
+}
+    </style>
+</head>
+
+<body>
+    <nav>
+        <div class="logo">MySite</div>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Menu</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="banner">
+        <h1>Welcome to My Restaurant</h1>
+    </div>
+
+    <div class="content">
+        <h2>About Us</h2>
+        <p>We offer a variety of delicious dishes made with fresh ingredients. Explore our specialties and feel the
+            taste of heaven.</p>
+    </div>
+
+    <section class="specialties">
+        <h2>Our Specialties</h2>
+        <div class="items">
+            <div class="specialty-item">
+                <img src="Grilled-Chili-Cilantro-Lime-Chicken-9.jpg" alt="Dish 1">
+                <h3>Spicy Grilled Chicken</h3>
+                <p>A flame grilled chicken with a touch of spices.</p>
+            </div>
+            <div class="specialty-item">
+                <img src="images.jpg" alt="Dish 2">
+                <h3>Italian Pasta</h3>
+                <p>Authentic Italian Pasta with rich flavors.</p>
+            </div>
+            <div class="specialty-item">
+                <img src="fresh-summer-vegetable-salad-91664-1.jpeg" alt="Dish 3">
+                <h3>Fresh Salad</h3>
+                <p>Organic vegetables served with our signature dressing.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="portfolio">
+        <h2>Menu Gallery</h2>
+        <div class="gallery">
+            <div class="gallery-item">
+                <img src="easy-cold-appetizers.jpg" alt="Gallery 1">
+                <p>Appetizers</p>
+            </div>
+            <div class="gallery-item">
+                <img src="3Course-Hero-1.jpg" alt="Gallery 2">
+                <p>Main Course</p>
+            </div>
+            <div class="gallery-item">
+                <img src="collage.jpg" alt="Gallery 3">
+                <p>Desserts</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="social-media">
+        <h2>Follow Us</h2>
+        <p>Stay connected with our latest offers & delicious updates!</p>
+        <div class="social-icons">
+            <a href="#"><img src="https://img.icons8.com/ios-filled/50/000000/facebook.png" alt="Facebook"></a>
+            <a href="#"><img src="https://img.icons8.com/ios-filled/50/000000/instagram-new.png" alt="Instagram"></a>
+            <a href="#"><img src="https://img.icons8.com/ios-filled/50/000000/twitter.png" alt="Twitter"></a>
+            <a href="#"><img src="https://img.icons8.com/ios-filled/50/000000/tiktok.png" alt="TikTok"></a>
+        </div>
+    </section>
+
+</body>
+</html>
